@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: monospace;
+  overflow: hidden;
+}
+
+#forest {
+  background: url("assets/forest.gif") repeat;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.icon {
+  color: white;
+  background: rgba(0,0,0,0.5);
+  padding: 6px;
+  margin: 10px;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.window {
+  position: absolute;
+  top: 80px;
+  left: 60px;
+  width: 260px;
+  background: #f0f0f0;
+  border: 3px solid #000;
+  display: none;
+}
+
+.title {
+  background: #0044cc;
+  color: white;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.content {
+  padding: 10px;
+}
+
+#taskbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #c0c0c0;
+  padding: 6px;
+}
